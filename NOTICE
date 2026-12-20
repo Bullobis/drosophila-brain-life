@@ -1,0 +1,10 @@
+本仓库中的原创代码与文档采用 MIT 许可（见 LICENSE）。
+
+以下第三方内容不在 MIT 许可范围内，归各自作者所有，按其原始许可使用：
+
+- FlyWire FAFB 成年果蝇全脑连接组（v783）与细胞类型注释 — FlyWire Consortium
+  https://flywire.ai/
+- philshiu/Drosophila_brain_model（MIT）— Philip Shiu, Nico Spiller 等
+  https://github.com/philshiu/Drosophila_brain_model
+
+本仓库不分发上述原始数据，只提供下载与转换脚本。

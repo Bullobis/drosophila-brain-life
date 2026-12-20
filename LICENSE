@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----------------------------------------------------------------------------
-本条许可只覆盖本仓库中的原创代码与文档。
-FlyWire 连接组数据、FlyWire 细胞类型注释以及 philshiu/Drosophila_brain_model
-的模型代码归各自作者所有，按其原始许可使用；本仓库不重新分发原始数据，
-只提供下载与转换脚本（见 README「数据从哪里来」）。

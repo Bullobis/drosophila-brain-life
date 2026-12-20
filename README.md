@@ -189,4 +189,4 @@ java -Xmx1g -cp build/jvm fly3d.QL 3.0 24                       # 无人干预�
 
 ## 许可
 
-原创代码与文档：MIT，见 [LICENSE](LICENSE)。第三方数据与模型代码归各自作者，按原始许可使用，本仓库不重新分发。
+原创代码与文档：MIT，见 [LICENSE](LICENSE)。第三方数据与模型代码归各自作者，按原始许可使用，详见 [NOTICE](NOTICE)；本仓库不重新分发。
