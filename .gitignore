@@ -1,0 +1,23 @@
+# 构建产物
+build/
+build-2d/
+out/
+*.apk
+*.idsig
+
+# 签名密钥：不要提交到仓库
+keystore/
+*.keystore
+*.jks
+
+# FlyWire 原始数据（体积大、有独立许可，按 README 自行下载）
+data/
+
+# 大二进制：连接组包由 tools/build_pack.py 生成
+flybrain.bin
+flybrain.json
+
+# 临时文件
+*.log
+__pycache__/
+.DS_Store
